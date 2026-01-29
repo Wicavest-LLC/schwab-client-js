@@ -10,7 +10,7 @@
     "dev": "concurrently --kill-others-on-fail \"next dev\" \"wait-on http://localhost:3000 && opener http://localhost:3000\""
   },
   "dependencies": {
-    "next": "15.3.5",
+    "next": "16.1.5",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-is": "^19.1.0",
